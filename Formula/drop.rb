@@ -19,14 +19,14 @@ class Drop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/carabiner-dev/drop/releases/download/v0.2.1/drop-v0.2.1-darwin-arm64"
-      sha256 "4f69d41578d4d8778d1c63d29902f907c06233dbe7699fce0028775ccfe92c4d"
+      url "https://github.com/carabiner-dev/drop/releases/download/v0.2.2/drop-v0.2.2-darwin-arm64"
+      sha256 "8cc1f1f8988fe3e75ff0ec19eaf893dd47712861ec07c49677cfb97118374384"
     end
 
     # No darwin/amd64 binary is published, Intel macs build from source.
     on_intel do
-      url "https://github.com/carabiner-dev/drop/archive/refs/tags/v0.2.1.tar.gz"
-      sha256 "4fa314f537b640bdbf635e785d5ac98e0aeb5da76900c533e415e0d0d9559824"
+      url "https://github.com/carabiner-dev/drop/archive/refs/tags/v0.2.2.tar.gz"
+      sha256 "91a394b63e4f5166f426c09123ac51202b722c6bc31bd878bec8d4bfa547b9cc"
 
       depends_on "go" => :build
     end
@@ -34,13 +34,13 @@ class Drop < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/carabiner-dev/drop/releases/download/v0.2.1/drop-v0.2.1-linux-arm64"
-      sha256 "9cdb67d640798f56295047804f79d19251816943caf2a9a69cee16b5b35107a2"
+      url "https://github.com/carabiner-dev/drop/releases/download/v0.2.2/drop-v0.2.2-linux-arm64"
+      sha256 "a054ae7217eb327dddb81400f41b0f04234eb800db2d1c9fabb69f4667a74fc1"
     end
 
     on_intel do
-      url "https://github.com/carabiner-dev/drop/releases/download/v0.2.1/drop-v0.2.1-linux-amd64"
-      sha256 "946a430fca781dd3062a93e9fb7bf93e827e4e39d3a632eec7b5ec2ebde91cf8"
+      url "https://github.com/carabiner-dev/drop/releases/download/v0.2.2/drop-v0.2.2-linux-amd64"
+      sha256 "e5f1d45a90e1592bdb0b9fda16ae7e23deea5e1c74de66143950dc6e2a1e1c3d"
     end
   end
 
