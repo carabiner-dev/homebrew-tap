@@ -19,6 +19,13 @@
 # HEAD installs, and platforms the projects publish no binaries for (Intel
 # macs), still build from source.
 module DropInstall
+  # The token Homebrew uses against the GitHub API, lent to drop to avoid
+  # the anonymous rate limit. It is read here, as the formula is loaded:
+  # Homebrew deletes every variable that looks like a secret from the
+  # environment before it runs install, its own token included, and spares
+  # this one only while it evaluates the formula file.
+  GITHUB_API_TOKEN = ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", nil).freeze
+
   # Whether a release binary can be downloaded for this install.
   def prebuilt_binary?
     return false if build.head?
@@ -44,10 +51,7 @@ module DropInstall
   # Downloads the release binary of the formula's version with drop, which
   # verifies it before writing it, and installs it.
   def drop_install(repo)
-    # Homebrew scrubs the environment of the build, but keeps its own
-    # token. Lend it to drop to avoid the anonymous GitHub API rate limit.
-    token = ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", nil)
-    ENV["GITHUB_TOKEN"] = token if token.present?
+    ENV["GITHUB_TOKEN"] = GITHUB_API_TOKEN if GITHUB_API_TOKEN.present?
 
     download = buildpath/"drop-download"
     system "drop", "get", "#{repo}@v#{version}", "--directory", download
