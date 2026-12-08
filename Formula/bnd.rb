@@ -8,8 +8,8 @@ class Bnd < Formula
 
   desc "Utility to work with sigstore bundles and in-toto attestations"
   homepage "https://github.com/carabiner-dev/bnd"
-  url "https://github.com/carabiner-dev/bnd/archive/refs/tags/v0.4.7.tar.gz"
-  sha256 "ae3d991cae3e098d4e8d9b5eb5ac03b10bc8d27138f5074f7061c1aa1f3f04ba"
+  url "https://github.com/carabiner-dev/bnd/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "eec3201931e936725ace5cb27367cc999bfcda38b2df91bace67a710e0d713b7"
   license "Apache-2.0"
 
   head do
