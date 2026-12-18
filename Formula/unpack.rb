@@ -8,8 +8,8 @@ class Unpack < Formula
 
   desc "Discover codebases and extract dependencies from a project directory"
   homepage "https://github.com/carabiner-dev/unpack"
-  url "https://github.com/carabiner-dev/unpack/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "c48bed874b6adcff3127f19e186234aa9db943768bc0c1617cde85b4b62a3091"
+  url "https://github.com/carabiner-dev/unpack/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "5806ea01f66959f2e483390b0147a7071709c812c2c96418ba5ba4f26b5dcd73"
   license "Apache-2.0"
 
   head do
