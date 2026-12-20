@@ -8,8 +8,8 @@ class Policyctl < Formula
 
   desc "Tool to manage AMPEL policies"
   homepage "https://github.com/carabiner-dev/policyctl"
-  url "https://github.com/carabiner-dev/policyctl/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "14f48aa9405fdfdd363fea8b5f5d1f7dbab29b029ae57968a9539d0c78f9e5de"
+  url "https://github.com/carabiner-dev/policyctl/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "59dd1a8b36f85b91439c7d6705b576f76935d014a8c4f6abae59b50bb7212849"
   license "Apache-2.0"
 
   head do
